@@ -37,11 +37,13 @@ Aspiring robotics engineer
   <a href="mailto:brackgianna@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-### 📊 GitHub Stats
+### Stats
 
-<p align="center">
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=[robogirl11]&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<details>
+  <summary><h2> <img align="center" src="https://github.com/[robogirl11]/[robogirl11]/blob/main/icons/stats.gif" width="32"/> Stats</h2></summary>
+  <div align="center">
+    ![](https://github-readme-stats.vercel.app/api/top-langs/?username=[robogirl11]&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-</p>
+</details>
 
 ---
