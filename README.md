@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/robogirl11">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=420&text=Heyyy!!" alt="Heyyy!!" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=a1f7da&fontSize=54&height=90&width=420&text=Heyyy!!" alt="Heyyy!!" />
   </a>
 </p>
 
